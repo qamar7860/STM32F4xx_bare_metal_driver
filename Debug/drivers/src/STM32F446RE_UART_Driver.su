@@ -1,0 +1,15 @@
+../drivers/src/STM32F446RE_UART_Driver.c:29:6:USART_SetBaudRate	40	static
+../drivers/src/STM32F446RE_UART_Driver.c:106:6:USART_Init	24	static
+../drivers/src/STM32F446RE_UART_Driver.c:206:6:USART_DeInit	16	static
+../drivers/src/STM32F446RE_UART_Driver.c:243:6:USART_PeripheralControl	16	static
+../drivers/src/STM32F446RE_UART_Driver.c:268:6:USART_PeriClockControl	16	static
+../drivers/src/STM32F446RE_UART_Driver.c:334:9:USART_GetFlagStatus	16	static
+../drivers/src/STM32F446RE_UART_Driver.c:361:6:USART_SendData	32	static
+../drivers/src/STM32F446RE_UART_Driver.c:420:6:USART_ReceiveData	32	static
+../drivers/src/STM32F446RE_UART_Driver.c:495:9:USART_SendDataIT	32	static
+../drivers/src/STM32F446RE_UART_Driver.c:529:9:USART_ReceiveDataIT	32	static
+../drivers/src/STM32F446RE_UART_Driver.c:566:6:USART_ClearFlag	16	static
+../drivers/src/STM32F446RE_UART_Driver.c:587:6:USART_IRQInterruptConfig	16	static
+../drivers/src/STM32F446RE_UART_Driver.c:643:6:USART_IRQPriorityConfig	24	static
+../drivers/src/STM32F446RE_UART_Driver.c:668:6:USART_IRQHandling	32	static
+../drivers/src/STM32F446RE_UART_Driver.c:976:13:USART_ApplicationEventCallback	16	static

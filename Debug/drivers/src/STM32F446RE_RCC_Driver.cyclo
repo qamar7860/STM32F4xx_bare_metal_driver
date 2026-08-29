@@ -1,0 +1,4 @@
+../drivers/src/STM32F446RE_RCC_Driver.c:17:10:RCC_GetPCLK1Value	6
+../drivers/src/STM32F446RE_RCC_Driver.c:81:10:RCC_GetPCLK2Value	4
+../drivers/src/STM32F446RE_RCC_Driver.c:119:11:RCC_GetPLLOutputClock	1
+../drivers/src/STM32F446RE_RCC_Driver.c:124:6:delay	2
